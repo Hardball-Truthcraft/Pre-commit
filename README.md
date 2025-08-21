@@ -1,1 +1,7 @@
 # Pre-commit
+repos:
+- repo: https://github.com/igorshubovych/markdownlint-cli
+  rev: v0.41.0
+  hooks:
+  - id: markdownlint
+    args: ["--fix"]
